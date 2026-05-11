@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="css/all.min.css">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <!--Navbar-->
+  <nav class="navbar navbar-expand-lg navbar-light">
+    <div class="container">
+      <a class="navbar-brand d-flex justify-content-between" href="#">
+        <i class="fa-solid fa-utensils me-2 fs-5"></i>
+        <div class="navbar-brand-text">
+          <h4 class="weghit700-size18 mb-0">What's For Dinner</h4>
+          <p class="weghit400-size14 ">Your daily meal inspiration</p>
+        </div>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarRight">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarRight">
+        <div class="d-flex align-items-center gap-3">
+
+          <i class="fa-regular fa-bookmark"></i>
+          <i class="fa-solid fa-clock-rotate-left"></i>
+          <i class="fa-solid fa-gear"></i>
+          <img src="imges/imgi_1_avatar-4.jpg" class="rounded-circle border border-2 border-warning" width="35" alt="avtar-img">
+
+        </div>
+      </div>
+
+
+
+    </div>
+  </nav>
+
+  <!--home-->
+  <div id="What-Dinner">
+    <div class="container">
+      <div class="card mb-3 m-auto border-0 rounded-5" style="max-width: 1500px;">
+        <div class="row g-0 justify-content-between">
+          <div class="col-md-5 ">
+            <div class="left-side">
+
+              <img id="mealImage" src=""
+                class="rounded-start-5 w-100 meal-img" alt="meal-img">
+
+
+              <div class="rating-box">
+                ⭐ <span id="mealRating"></span></div>
+
+
+              <div class="bottom-info rounded">
+                <div class="row text-center m-auto">
+
+                  <div class="col-4 info-item">
+                    <i class="fa-regular fa-clock text-warning"></i>
+                    <p class=" text-body-secondary">Prep Time</p>
+                    <p id="prepTime"></p>
+                  </div>
+
+                  <div class="col-4 info-item">
+                    <i class="fa-solid fa-fire text-danger"></i>
+                    <p class=" text-body-secondary">Cook Time</p>
+                    <p id="cookTime"></p>
+                  </div>
+
+                  <div class="col-4 info-item">
+                    <i class="fa-solid fa-users text-primary"></i>
+                    <p class=" text-body-secondary">Servings</p>
+                    <p id="servings"></p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+
+          <div class="col-md-7">
+            <div class="card-body p-4">
+              <div class="d-flex gap-2">
+
+                <span id="difficulty" class="badge-custom"></span>
+
+                <span id="category" class="badge-custom2"></span>
+
+              </div>
+              <div class="d-flex justify-content-between">
+                <div>
+                  <h2 id="mealTitle" class="meal-title"></h2>
+                  <p id="mealDescription" class="card-text text-body-secondary"></p>
+                </div>
+                <div class="icons d-flex justify-content-between gap-2">
+                  <div class="icon-bg  rounded-3 ">
+                    <i class="fa-solid fa-bookmark fs-6 text-main"></i>
+                  </div>
+                  <div class="icon-bg  rounded-3 ">
+                    <i class="fa-brands fa-bluetooth-b text-main fs-6 "></i>
+                  </div>
+                </div>
+              </div>
+              <div class="d-flex  align-content-start gap-2 bg-red rounded p-2 mt-4">
+                <i class="fa-solid fa-triangle-exclamation text-danger mt-2 fs-4"></i>
+                <div>
+                  <h6 class="text-danger mb-0">Extended Preparation Time</h6>
+                  <p class="text-red"><small>This recipe requires more than 45 minutes to prepare. Plan
+                      accordingly!</small></p>
+                </div>
+              </div>
+
+              <ul class="nav justify-content-center nav-pills mb-4 mt-4" id="pills-tab" role="tablist">
+
+                <li class="nav-item">
+                  <button class="nav-link active" data-bs-toggle="pill" data-bs-target="#pills-ingredients"
+                    type="button">
+                   <i class="fa-solid fa-list"></i> Ingredients
+                  </button>
+                </li>
+
+                <li class="nav-item">
+                  <button class="nav-link" data-bs-toggle="pill" data-bs-target="#pills-instructions" type="button">
+                   <i class="fa-solid fa-book-open"></i> Instructions
+                  </button>
+                </li>
+
+                <li class="nav-item">
+                  <button class="nav-link" data-bs-toggle="pill" data-bs-target="#pills-nutrition" type="button">
+                   <i class="fa-solid fa-chart-pie"></i> Nutrition
+                  </button>
+                </li>
+
+                <li class="nav-item">
+                  <button class="nav-link" data-bs-toggle="pill" data-bs-target="#pills-tips" type="button">
+                   <i class="fa-regular fa-lightbulb"></i> Chef's tips
+                  </button>
+                </li>
+              </ul>
+              <div class="tab-content" id="pills-tabContent">
+
+                <!-- ingredients -->
+                <div class="tab-pane fade show active" id="pills-ingredients">
+                  <div id="ingredientsBox" class="p-4 bg-orange rounded-4"></div>
+                </div>
+
+                <!-- instructions -->
+                <div class="tab-pane fade" id="pills-instructions">
+                  <div id="instructionsBox" class="p-4"></div>
+                </div>
+
+                <!-- nutrition -->
+                <div class="tab-pane fade" id="pills-nutrition">
+                  <div class="row g-4">
+
+                    <!-- Calories -->
+                    <div class="col-md-6">
+                      <div class="nutrition-card d-flex justify-content-between align-items-center p-4 rounded-4">
+
+                        <div class="d-flex align-items-center gap-3">
+
+                          <div class="nutrition-icon bg-warning-subtle text-warning rounded">
+                            <i class="fa-solid fa-fire"></i>
+                          </div>
+
+                          <h6 class="mb-0 text-body-secondary">Calories</h6>
+
+                        </div>
+
+                        <h4 id="calories" class="fw-bold mb-0"></h4>
+
+                      </div>
+                    </div>
+
+                    <!-- Protein -->
+                    <div class="col-md-6">
+                      <div class="nutrition-card d-flex justify-content-between align-items-center p-4 rounded-4">
+
+                        <div class="d-flex align-items-center gap-3">
+
+                          <div class="nutrition-icon bg-primary-subtle text-primary rounded">
+                            <i class="fa-solid fa-dumbbell"></i>
+                          </div>
+
+                          <h6 class="mb-0 text-body-secondary">Protein</h6>
+
+                        </div>
+
+                        <h4 id="protein" class="fw-bold mb-0"></h4>
+
+                      </div>
+                    </div>
+
+                    <!-- Carbohydrates -->
+                    <div class="col-md-6">
+                      <div class="nutrition-card d-flex justify-content-between align-items-center p-4 rounded-4">
+
+                        <div class="d-flex align-items-center gap-3">
+
+                          <div class="nutrition-icon bg-warning-subtle text-warning-emphasis rounded">
+                            <i class="fa-solid fa-wheat-awn"></i>
+                          </div>
+
+                          <h6 class="mb-0 text-body-secondary">Carbohydrates</h6>
+
+                        </div>
+
+                        <h4 class="fw-bold mb-0" id="carbs"></h4>
+
+                      </div>
+                    </div>
+
+                    <!-- Fat -->
+                    <div class="col-md-6">
+                      <div class="nutrition-card d-flex justify-content-between align-items-center p-4 rounded-4">
+
+                        <div class="d-flex align-items-center gap-3">
+
+                          <div class="nutrition-icon bg-danger-subtle text-danger rounded">
+                            <i class="fa-solid fa-droplet"></i>
+                          </div>
+
+                          <h6 class="mb-0 text-body-secondary">Fat</h6>
+
+                        </div>
+
+                        <h4 id="fat" class="fw-bold mb-0"></h4>
+
+                      </div>
+                    </div>
+
+                    <!-- Fiber -->
+                    <div class="col-md-6">
+                      <div class="nutrition-card d-flex justify-content-between align-items-center p-4 rounded-4">
+
+                        <div class="d-flex align-items-center gap-3">
+
+                          <div class="nutrition-icon bg-success-subtle text-success rounded">
+                            <i class="fa-solid fa-seedling"></i>
+                          </div>
+
+                          <h6 class="mb-0 text-body-secondary">Fiber</h6>
+
+                        </div>
+
+                        <h4 id="fiber" class="fw-bold mb-0"></h4>
+
+                      </div>
+                    </div>
+
+                    <!-- Sodium -->
+                    <div class="col-md-6">
+                      <div class="nutrition-card d-flex justify-content-between align-items-center p-4 rounded-4">
+
+                        <div class="d-flex align-items-center gap-3">
+
+                          <div class="nutrition-icon bg-danger-subtle text-danger-emphasis rounded">
+                            <i class="fa-solid fa-cube"></i>
+                          </div>
+
+                          <h6 class="mb-0 text-body-secondary">Sodium</h6>
+                        </div>
+                        <h4 id="sodium" class="fw-bold mb-0"></h4>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- tips -->
+                <div class="tab-pane fade" id="pills-tips">
+                  <div id="tipsBox" class="p-4"></div>
+                </div>
+              </div>
+              <button id="randomBtn" class="btn-primary rounded-3 text-white ">
+                <i class="fa-solid fa-rotate"></i>
+                Try Another Recipe
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+   </div>
+  </div>
+
+
+
+
+
+
+
+
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>

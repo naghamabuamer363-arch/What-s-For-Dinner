@@ -1,0 +1,256 @@
+#What-Dinner {
+  background-color: #fff8ec;
+  width: 100%;
+  padding-top: 30px;
+
+}
+
+:root {
+  --main-color: #F54900;
+}
+
+.text-main {
+  color: var(--main-color);
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.navbar {
+  background-color: #ffffff;
+}
+
+.fa-utensils {
+  background-color: #FF4A20;
+  color: white;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  padding: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.weghit700-size18 {
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 32px;
+}
+
+.weghit400-size14 {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  color: oklch(0.551 0.027 264.364);
+}
+.meal-title{
+ font-weight: 700;
+ font-size: 36px;
+ line-height: 40px;
+ color:oklch(0.21 0.034 264.665);
+}
+
+.text-red {
+  color: #FB2C36;
+}
+
+.bg-red {
+  background-color: #FEF2F2;
+}
+
+.nav-pills .nav-link {
+  color: oklch(0.551 0.027 264.364);
+  position: relative;
+  background: transparent;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.nav-pills .nav-link:hover {
+  color: #000;
+  background-color: transparent;
+}
+
+.nav-pills .nav-link.active {
+  color: #FF6900;
+  background: transparent;
+}
+
+.nav-pills .nav-link::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: 0;
+  height: 2px;
+  background: #FF6900;
+  transform: translateX(-50%);
+}
+
+.nav-pills .nav-link.active::after {
+  width: 80%;
+}
+
+.icon-bg {
+  background-color: #FFF9ED;
+  width: 45px;
+  height: 45px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.icon-bg:hover {
+  background-color: #ffd6a7;
+}
+
+.btn-primary {
+  background-color: var(--main-color);
+  border: none;
+  padding: 10px;
+  transition: 0.5s;
+}
+
+.btn-primary:hover {
+  background-color: var(--main-color);
+  transform: scale(1.1);
+}
+
+.bg-orange {
+  background-color: #fff9ec;
+}
+
+.bottom-info {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  right: 20px;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 25px;
+  padding: 20px;
+}
+
+.left-side {
+  position: relative;
+  height: 850px;
+}
+
+.meal-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.rating-box {
+  position: absolute;
+  top: 25px;
+  left: 25px;
+  background: white;
+  padding: 12px 20px;
+  border-radius: 50px;
+  font-weight: bold;
+}
+
+.left-side img {
+  width: 100%;
+  object-fit: cover;
+}
+
+.badge-custom {
+  background: #e7f7eb;
+  color: green;
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+.badge-custom2 {
+  background: #e7edff;
+  color: blue;
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+.ingredient-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.instruction-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.ingredient-number {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #FF6900;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+}
+
+.instruction-number{
+  width: 35px;
+  height: 35px;
+  background-color:#FF6900;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold; 
+}
+
+.tips-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+  background-color: #FFFBEB;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.tips-icon {
+  background-color: #E17100;
+  color: #f9fafb;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+}
+
+.nutrition-card {
+  background-color: #f9fafb;
+}
+
+.nutrition-icon {
+  width: 30px;
+  height: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#pills-tab {
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
+
+.tab-content {
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 20px;
+  margin-bottom: 20px;
+}
